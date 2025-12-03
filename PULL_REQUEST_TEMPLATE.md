@@ -8,11 +8,11 @@ Descreva brevemente o que foi feito e o motivo das mudanças.
 
 ## 📋 Tarefas realizadas
 
-- [ ] Adiciona função de login (`login.js`)
+- [ ] tarefa 1
 
-- [ ] Cria validação de formulário
+- [ ] tarefa 2
 
-- [ ] Atualiza README com instruções de uso
+- [ ] tarefa 3
 
 ---
 
@@ -30,4 +30,12 @@ Descreva brevemente o que foi feito e o motivo das mudanças.
 
 ## 📎 Referências
 
-> Issue relacionada: #123
+> Issues relacionadas (se preciso): 
+
+---
+
+## 📷 Prévia
+
+Adicione prints ou códigos como prévia da sua mudança (se preciso)
+
+- _foto_
