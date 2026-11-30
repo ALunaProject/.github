@@ -2,7 +2,8 @@
 
 Luna é um programa desenvolvido com o objetivo de reunir em um só lugar tudo o que o público gamer precisa. Desde notícias atualizadas sobre o universo dos jogos até ferramentas de descoberta de novas experiências e espaços para socialização entre jogadores.
 
-<img width="1819" height="1770" alt="Frame 1000001610" src="https://github.com/user-attachments/assets/232b3486-ef82-4fc9-9265-b1d42dad87ba" />
+<img width="1779" height="1770" alt="Frame 1000001610 (1)" src="https://github.com/user-attachments/assets/ba10b07c-5871-487b-8a9d-a43651ae6de3" />
+
 
 
 ## 🚀 Visão Geral
