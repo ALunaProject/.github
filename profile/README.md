@@ -18,20 +18,6 @@ A Luna nasceu com a proposta de ser um hub completo para gamers, oferecendo:
 
 >A ideia do projeto surgiu durante uma sessão de brainstorm entre os integrantes do grupo, unindo paixão por games e o desejo de construir algo que ultrapasse as barreiras da sala de aula.
 
-## 🧬 Origem do Nome
-
-O nome LUNA é uma junção das iniciais dos integrantes:
-
-- L de Lyan
-
-- U de Lucas
-
-- N de Nathalia
-
-- A de Alves (sobrenome de Vitor Alves)
-
-> Representando a união e colaboração entre todos os membros da equipe.
-
 ## 🎯 Objetivo do Projeto
 
 Transformar o Luna em uma plataforma real, que facilite o dia a dia de jogadores e estimule novas formas de interação dentro da comunidade gamer. A meta é criar algo útil, moderno e que os próprios desenvolvedores gostariam de usar.
